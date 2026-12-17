@@ -42,7 +42,7 @@ jobs:
           - rid: osx-arm64
             os: darwin
             arch: aarch64
-            runner: macos-14
+            runner: macos-latest
             ext: tar.gz
           - rid: win-x64
             os: windows
