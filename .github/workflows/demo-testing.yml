@@ -31,7 +31,7 @@ jobs:
         run: |
           if [ "$RUNNER_OS" = "Windows" ]; then
             curl -sL https://github.com/fullstorydev/grpcurl/releases/download/v1.9.3/grpcurl_1.9.3_windows_x86_64.zip -o grpcurl.zip
-            unzip -o grpcurl.zip grpcurl.exe
+            7z x -y grpcurl.zip grpcurl.exe
             echo "$PWD" >> $GITHUB_PATH
           elif [ "$RUNNER_OS" = "macOS" ]; then
             brew install grpcurl
